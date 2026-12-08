@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-garlic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-garlic)"/>
+  <circle cx="264" cy="48" r="36" fill="#a16207" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="202" rx="76" ry="15" fill="#713f12" opacity="0.14"/>
+        <ellipse cx="138" cy="146" rx="54" ry="42" transform="rotate(-12 138 146)" fill="#a16207"/>
+        <ellipse cx="192" cy="156" rx="44" ry="34" transform="rotate(14 192 156)" fill="#d97706" opacity="0.9"/>
+        <circle cx="118" cy="134" r="4" fill="#fef3c7" opacity="0.5"/>
+        <circle cx="152" cy="156" r="3.5" fill="#78350f" opacity="0.35"/>
+        <circle cx="200" cy="148" r="3" fill="#fef3c7" opacity="0.45"/>
+        
+</svg>

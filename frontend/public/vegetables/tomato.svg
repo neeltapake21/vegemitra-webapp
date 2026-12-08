@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-tomato" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-tomato)"/>
+  <circle cx="264" cy="48" r="36" fill="#dc2626" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="204" rx="70" ry="16" fill="#7f1d1d" opacity="0.14"/>
+        <circle cx="136" cy="142" r="52" fill="#dc2626"/>
+        <circle cx="188" cy="150" r="46" fill="#ef4444"/>
+        <ellipse cx="122" cy="122" rx="16" ry="10" transform="rotate(-25 122 122)" fill="#fca5a5" opacity="0.45"/>
+        <path d="M136 90 C126 78 144 74 146 88 C156 76 164 88 148 94 C156 102 140 106 136 96 C122 104 118 92 136 90 Z" fill="#15803d"/>
+        <path d="M188 104 C180 94 194 90 196 102 C204 92 212 102 198 108 Z" fill="#16a34a"/>
+        
+</svg>

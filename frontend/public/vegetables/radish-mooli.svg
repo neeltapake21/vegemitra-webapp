@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-radish-mooli" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-radish-mooli)"/>
+  <circle cx="264" cy="48" r="36" fill="#64748b" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="206" rx="68" ry="14" fill="#14532d" opacity="0.12"/>
+        <path d="M114 96 C126 84 148 86 164 102 L206 184 C210 192 200 198 192 192 L116 130 C104 118 104 104 114 96 Z" fill="#64748b"/>
+        <path d="M116 96 C100 80 94 64 104 58 M122 92 C116 70 124 56 134 58 M128 96 C138 78 148 72 154 78" stroke="#16a34a" stroke-width="5" stroke-linecap="round" fill="none"/>
+        
+</svg>

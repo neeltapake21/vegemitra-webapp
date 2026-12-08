@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-broccoli" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-broccoli)"/>
+  <circle cx="264" cy="48" r="36" fill="#15803d" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="204" rx="74" ry="15" fill="#14532d" opacity="0.14"/>
+        <path d="M102 152 C92 186 126 202 160 198 C194 202 228 186 218 152 C194 168 126 168 102 152 Z" fill="#16a34a"/>
+        <circle cx="132" cy="126" r="30" fill="#15803d" stroke="#cbd5e1" stroke-width="2"/>
+        <circle cx="188" cy="128" r="28" fill="#15803d" stroke="#cbd5e1" stroke-width="2"/>
+        <circle cx="160" cy="108" r="34" fill="#15803d" stroke="#cbd5e1" stroke-width="2"/>
+        <circle cx="160" cy="142" r="30" fill="#15803d"/>
+        
+</svg>

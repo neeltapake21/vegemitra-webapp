@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-palak-paneer-prep-pack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-palak-paneer-prep-pack)"/>
+  <circle cx="264" cy="48" r="36" fill="#15803d" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="206" rx="84" ry="16" fill="#133224" opacity="0.14"/>
+        <rect x="78" y="88" width="164" height="108" rx="22" fill="#133224"/>
+        <rect x="86" y="96" width="148" height="92" rx="16" fill="#faf6ea"/>
+        <circle cx="122" cy="134" r="24" fill="#22c55e" opacity="0.9"/>
+        <circle cx="162" cy="126" r="22" fill="#ef4444" opacity="0.9"/>
+        <circle cx="198" cy="136" r="24" fill="#ea580c" opacity="0.9"/>
+        <rect x="108" y="152" width="26" height="20" rx="5" fill="#9ae633"/>
+        <rect x="148" y="150" width="26" height="22" rx="5" fill="#facc15"/>
+        <rect x="186" y="154" width="24" height="18" rx="5" fill="#16a34a"/>
+        <path d="M110 112 Q160 72 210 112" stroke="#15803d" stroke-width="3" fill="none" opacity="0.5"/>
+        <rect x="116" y="64" width="88" height="20" rx="10" fill="#9ae633"/>
+        <text x="160" y="78" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#133224">COMBO PACK</text>
+        
+</svg>

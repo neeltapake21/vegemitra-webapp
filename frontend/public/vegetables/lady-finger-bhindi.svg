@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg-lady-finger-bhindi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#ecfdf5"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="24" fill="url(#bg-lady-finger-bhindi)"/>
+  <circle cx="264" cy="48" r="36" fill="#16a34a" opacity="0.08"/>
+  <circle cx="52" cy="196" r="42" fill="#16a34a" opacity="0.07"/>
+  
+        <ellipse cx="160" cy="204" rx="74" ry="14" fill="#14532d" opacity="0.12"/>
+        <path d="M96 156 C120 96 184 80 226 108 C210 156 154 184 96 156 Z" fill="#16a34a"/>
+        <circle cx="136" cy="142" r="11" fill="#bbf7d0"/>
+        <circle cx="162" cy="130" r="11" fill="#bbf7d0"/>
+        <circle cx="188" cy="118" r="10" fill="#bbf7d0"/>
+        <path d="M108 176 C140 162 190 152 224 166" stroke="#15803d" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.85"/>
+        
+</svg>
